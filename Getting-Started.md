@@ -1,7 +1,6 @@
 To start developing you have to install two dependencies:
 
 * SQLite Plugin
-* Xamarin (optional)
 
 ## SQLite Plugin
 You have to install SQlite via the Visual Studio Extensions.
@@ -14,7 +13,3 @@ Please ensure that you register an app for the usage with OneDrive and add the I
 [Link](http://go.microsoft.com/fwlink/p/?LinkId=193157)
 
 You then have to place your ID in the OneDriveAuthenticator Placeholder.
-
-## Xamarin
-If you don't have and don't wanna install Xamarin then you just have to unload the projects for Android and IOS. Also if you have an Indie subscription you won't be able to build these projects in Visual Studio, therefore unload  them there and build in Xamarin Studio.
-As written in the Readme you can apply for an Xamarin Open Source License.
