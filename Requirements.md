@@ -1,4 +1,4 @@
-To start developing you have to install two dependencies:
+To start developing you have to fulfil these two dependencies:
 
 * SQLite Plugin
 
