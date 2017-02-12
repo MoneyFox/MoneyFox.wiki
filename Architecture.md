@@ -1,1 +1,5 @@
-![](https://www.draw.io/?chrome=0&lightbox=1&highlight=0000ff&edit=_blank&layers=1&title=Untitled%20Diagram.xml#R3ZZRb6MwDMc%2FDe9AGKOPa9f1Tro9VdOes2Agt4BRCKW9T38BTAGx060P1dQhIcX%2F2LFj%2F5Bw2CY%2F7jQvs2eMQTm%2Bm2oZO%2BzR8X3PvlaIj73pu2FIyokcPC%2FqlTZoL%2F8A6S6ptYyhmh1mEJWR5VwUWBQgzEzjWmMzd0tQzSsreQoLYS%2B4WqqvMjZZr0Z%2BOOo%2FQKbZkNkLV%2F3OGxfvqca6oHyOz5Lu6bdzPpxFF60yHmMzkdjWYRuNaPpVftyAaps7tJbiHP%2FpHw7n0jUU5rMx5HHgqoah8K48cxpa0mTSwL7korUbO3eHrTOTK2t5drnMSoUcQBs4TiQqYQeYg9GndmI0rfQstYFDTEjFEToRmc04l2C4YTaZydnxfG27oJt%2F3IX7xZ0htlSQidpkmGLB1XZU192ooT3AnffjNxhzIrB5bdBK4wm%2FEMv%2F9a3NPRMqrLUgidE3wXUKFBZe0lsNiht5mCf4dKPYgpbdy89LgUmkUhtUqDtvFnOIEmH1ymh8h8lOKCJ4S66KWDRHzHOXjHkfMRZeilh0O4gFX4pYsEBsXVeygKr6TpytrsXZ6nY4u%2FtSzu4WnD1ywx%2BE%2BF6k%2BffXIi1cNPCp5ciOBIsbbmAQXOlTteb4d9ftTf6h2fYv)
+ The Architecture is based on a simple three layer Architecture:
+![]
+(https://aspblogs.blob.core.windows.net/media/fredriknormen/WindowsLiveWriter/UsingWebServicesina3tierarchitecture_134F6/3tier_2.jpg)
+
+Additionally there is a Foundation Project for things who are used accross the layers.
