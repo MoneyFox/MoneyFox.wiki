@@ -1,3 +1,6 @@
+## Framework
+We use xUnit for test execution: https://xunit.github.io/
+
 ## Structure
 Unit tests should have these structure (including the comments):
 
