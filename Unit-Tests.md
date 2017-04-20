@@ -1,6 +1,7 @@
-# Structure
+## Structure
 Unit tests should have these structure (including the comments):
 
+```
 // Arrange
 [Code]
 
@@ -9,9 +10,11 @@ Unit tests should have these structure (including the comments):
 
 // Assert
 [Code]
-
-#Naming
+```
+## Naming
 Each test should be named after this schema:
-[MethodToTest]_[ExpectedBehaviour]
 
+```
+[MethodToTest]_[ExpectedBehavior]
+```
 If you want you can add a third block in between them with your input.
