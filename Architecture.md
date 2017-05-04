@@ -16,7 +16,3 @@ There is a [Wiki](https://github.com/MvvmCross/MvvmCross/wiki) on the GitHub pag
 Instead of the built in DI of MvvmCross we use [Autofac](https://github.com/autofac/Autofac) and hook it up to MvvmCross. This gives us a more mature DI since AutoFac offers a lot more features.
 
 All dependencies are registered in modules in every layer of the application. The higher lever then register the modules of the layers below.
-
-# Mapping between Entity and Business Objects
-We have to types of Models. First there are Entities who are responsible to describe the database in a code first manner. Second there are the Business Objects who are used to work with in the application and to display information on the UI. Between the DataAccess Layer and the Business Layer there is a mapping done via [AutoMapper](https://github.com/AutoMapper/AutoMapper) from one to another.
-The mapping rules are defined in the DataAccessModule.cs. This ensures that they are available once the application is started and all dependencies are available.
