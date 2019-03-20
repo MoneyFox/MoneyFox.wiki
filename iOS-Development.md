@@ -1,0 +1,1 @@
+If you want to build the moneyfox for iOS, you would have to create an apple IOS Developer Profile. After that, let us know so we can grant you access to the developer certificates so you can build and deploy it for your device.
